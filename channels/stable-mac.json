@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.2.0",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.2.0/Sakugaloader-Mac-v4.2.0.zip",
-  "sha256": "d8bac60e69b3e8e0959b75aea2302d033990b3c343551a1ce449c41d997e3adc",
+  "version": "4.3.0",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.0/Sakugaloader-Mac-v4.3.0.zip",
+  "sha256": "850ad4b39d4d489863cfa6133728f560cbcfb88cf4bed2ef842508f617c0d1d6",
   "notes": [
-    "New: Sakugaloader for Mac, with an installer and updates inside the panel.",
-    "On Mac, FFmpeg, clip cutting, Upscale and AniVocal need Apple Silicon (M1 or newer).",
-    "New look for the Trace tab.",
-    "SHA256 and ZIP checks, size limits, one update at a time, automatic backup and rollback."
+    "New: Real-CUGAN (Beta), an optional 2x Upscale model with firmer lines (Settings > Tools).",
+    "New: share clips with a short code and import them in the Library.",
+    "New: Library backup and restore, a filter for openings and hiding downloaded clips.",
+    "Clips sent to a Library folder are also moved into that folder on your computer."
   ]
 }
