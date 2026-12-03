@@ -2,13 +2,12 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.3.0",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.0/Sakugaloader-Mac-v4.3.0.zip",
-  "sha256": "850ad4b39d4d489863cfa6133728f560cbcfb88cf4bed2ef842508f617c0d1d6",
+  "version": "4.3.1",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.1/Sakugaloader-Mac-v4.3.1.zip",
+  "sha256": "9d5789da3681b03c7a2992c913556ef0c6cf51c337368fd83257a7f4bd06b5b6",
   "notes": [
-    "New: Real-CUGAN (Beta), an optional 2x Upscale model with firmer lines (Settings > Tools).",
-    "New: share clips with a short code and import them in the Library.",
-    "New: Library backup and restore, a filter for openings and hiding downloaded clips.",
-    "Clips sent to a Library folder are also moved into that folder on your computer."
+    "Fixed: the Real-CUGAN line in Settings > Tools matches the other tools, also in a narrow panel.",
+    "Real-CUGAN is no longer marked as Beta.",
+    "New update window on Windows, with a button to open After Effects (seen from the next update on)."
   ]
 }
