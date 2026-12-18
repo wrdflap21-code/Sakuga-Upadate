@@ -2,12 +2,10 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.3.1",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.1/Sakugaloader-v4.3.1.zip",
-  "sha256": "7b1197bc1b35a523ffb3f99ecaeec189be7bf475658f403939620d5b239d66f8",
+  "version": "4.3.2",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.2/Sakugaloader-v4.3.2.zip",
+  "sha256": "76e6fc6f6bb0f43fa7421742c498bf892ff7ddd0b2cf7c0eac2104426cafc37b",
   "notes": [
-    "Fixed: the Real-CUGAN line in Settings > Tools matches the other tools, also in a narrow panel.",
-    "Real-CUGAN is no longer marked as Beta.",
-    "New update window on Windows, with a button to open After Effects (seen from the next update on)."
+    "Fixed: installing the Upscale tools no longer says \"installed\" early or downloads twice (\"access denied\" error)."
   ]
 }
