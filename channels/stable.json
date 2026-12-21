@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.3.2",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.2/Sakugaloader-v4.3.2.zip",
-  "sha256": "76e6fc6f6bb0f43fa7421742c498bf892ff7ddd0b2cf7c0eac2104426cafc37b",
+  "version": "4.3.3",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.3/Sakugaloader-v4.3.3.zip",
+  "sha256": "064dcfdc5bc82dd4ae17e79b1102ee8c9283cbce6afd30096e07a978cfabf9d5",
   "notes": [
-    "Fixed: installing the Upscale tools no longer says \"installed\" early or downloads twice (\"access denied\" error)."
+    "Fixed: welcome tour animation, steady Next button and the folder message no longer covers the buttons."
   ]
 }
