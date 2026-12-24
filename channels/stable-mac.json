@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.3.3",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.3/Sakugaloader-Mac-v4.3.3.zip",
-  "sha256": "dda046c9a442417650c09b73a3bcd8ce22957d1606eb5c6d8cb11cfdf0e6b225",
+  "version": "4.3.4",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.4/Sakugaloader-Mac-v4.3.4.zip",
+  "sha256": "f5f010731845919a338997cb20219ab1b3029cc2ff90797bb0aca980d8f99fb2",
   "notes": [
-    "Fixed: welcome tour animation, steady Next button and the folder message no longer covers the buttons."
+    "Fixed: the Trace tab fills the panel (no dark bar) and the New Folder button no longer looks flattened."
   ]
 }

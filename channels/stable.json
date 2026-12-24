@@ -2,10 +2,15 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.3.3",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.3/Sakugaloader-v4.3.3.zip",
-  "sha256": "064dcfdc5bc82dd4ae17e79b1102ee8c9283cbce6afd30096e07a978cfabf9d5",
+  "version": "4.3.4",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.4/Sakugaloader-v4.3.4.zip",
+  "sha256": "c712c8acd00c4c0b01ae0128924bfd16f810a1a9c80a086589ae8d5c66f42268",
   "notes": [
-    "Fixed: welcome tour animation, steady Next button and the folder message no longer covers the buttons."
-  ]
+    "Fixed: the Trace tab fills the panel (no dark bar) and the New Folder button no longer looks flattened.",
+    "New: Settings > Tools opens the Sakugaloader Installer."
+  ],
+  "ae2018": {
+    "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.4/Sakugaloader-AE2018-v4.3.4.zip",
+    "sha256": "7db9aecc78121d70b3f8479c89739e322d03001bf76c0d89c4f3e93c631fc25d"
+  }
 }
