@@ -2,15 +2,14 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.3.4",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.4/Sakugaloader-v4.3.4.zip",
-  "sha256": "c712c8acd00c4c0b01ae0128924bfd16f810a1a9c80a086589ae8d5c66f42268",
+  "version": "4.3.5",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.5/Sakugaloader-v4.3.5.zip",
+  "sha256": "1c2adc573256bd9e68dbb9079f5644318eff0ee1a6416abde31defb8d0d22732",
   "notes": [
-    "Fixed: the Trace tab fills the panel (no dark bar) and the New Folder button no longer looks flattened.",
-    "New: Settings > Tools opens the Sakugaloader Installer."
+    "Fixed: updating no longer stops with \"The updater window did not start\" on slower PCs."
   ],
   "ae2018": {
-    "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.4/Sakugaloader-AE2018-v4.3.4.zip",
-    "sha256": "7db9aecc78121d70b3f8479c89739e322d03001bf76c0d89c4f3e93c631fc25d"
+    "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.5/Sakugaloader-AE2018-v4.3.5.zip",
+    "sha256": "deb45b4970c9339e68571f889343fec8bb93c7c636ed145ff8d3a1e39e468f3a"
   }
 }

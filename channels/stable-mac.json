@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.3.4",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.4/Sakugaloader-Mac-v4.3.4.zip",
-  "sha256": "f5f010731845919a338997cb20219ab1b3029cc2ff90797bb0aca980d8f99fb2",
+  "version": "4.3.5",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.5/Sakugaloader-Mac-v4.3.5.zip",
+  "sha256": "b0fbb2a1f6323833fb2bc0e213ceea28e6ed68fd71b9114b4da3a6ef858973fb",
   "notes": [
-    "Fixed: the Trace tab fills the panel (no dark bar) and the New Folder button no longer looks flattened."
+    "No changes on Mac: this version fixes the Windows updater."
   ]
 }
