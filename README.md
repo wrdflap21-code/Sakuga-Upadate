@@ -43,7 +43,6 @@ The **Tools** tab of the installer can also install FFmpeg, Real-ESRGAN (Upscale
 **Good to know**
 - The app is **not code-signed yet**, so Windows may show a blue *"Windows protected your PC"* screen. Click **More info**, then **Run anyway**.
 - Because the panel is unsigned, the installer turns on Adobe's **CEP developer mode** for the After Effects versions it finds. That is what lets After Effects load it.
-- Prefer a manual install? Download `Sakugaloader-v...zip` from [Releases](https://github.com/wrdflap21-code/Sakuga-Upadate/releases/latest), extract it, and run `Sakugaloader-Setup.exe` inside.
 
 ## Updates
 
