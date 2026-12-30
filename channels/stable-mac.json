@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.3.6",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.6/Sakugaloader-Mac-v4.3.6.zip",
-  "sha256": "2a7820398a266c72ad49460795b3b472033ff4888f4ef99dd623ed1044548573",
+  "version": "4.3.7",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.7/Sakugaloader-Mac-v4.3.7.zip",
+  "sha256": "09949f0f048b3efc56505e334dfd02ae14f2917b6eb84a6130e1d3f4796e40a0",
   "notes": [
     "No changes on Mac: this version is for the Windows updater."
   ]

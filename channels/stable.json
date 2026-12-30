@@ -2,15 +2,14 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "4.3.6",
-  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.6/Sakugaloader-v4.3.6.zip",
-  "sha256": "d4bfb64c56bd6ac92db28e16d3afba069f749a55623ba44f2a3802d0150ff495",
+  "version": "4.3.7",
+  "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.7/Sakugaloader-v4.3.7.zip",
+  "sha256": "5bb8d669f0062d2b4ddaf27633e6393609c60b9206ed123742c4f64bf3b9bfef",
   "notes": [
-    "Changed: smaller update file. Some antivirus programs were blocking the last one by mistake.",
-    "Fixed: when an antivirus blocks an update, the panel now says so clearly."
+    "Fixed: clicking update again while an update waits for After Effects to close no longer shows the \"120 seconds\" error."
   ],
   "ae2018": {
-    "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.6/Sakugaloader-AE2018-v4.3.6.zip",
-    "sha256": "20e4e81afb0c13cfa2acaf3f91c668976f95a7f2b23f287bcaab4891f83d93da"
+    "downloadUrl": "https://github.com/wrdflap21-code/Sakuga-Upadate/releases/download/v4.3.7/Sakugaloader-AE2018-v4.3.7.zip",
+    "sha256": "13d2d190bd488503517bd50483b88c72d24b40c734769c3f7a3856699b4406db"
   }
 }
